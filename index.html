@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowType 2026 | Session Longue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-overlay" onclick="document.getElementById('hidden-input').focus(); this.style.display='none';">
+        <h1>Clique ici pour activer le clavier</h1>
+        <p>Choisis un texte ci-dessous et commence à taper.</p>
+    </div>
+
+    <div class="main-wrapper">
+        <nav class="text-selector">
+            <select id="source-chooser">
+                <option value="">--- Sélectionne un parcours de dactylo ---</option>
+                <option value="germinal">Émile Zola - Germinal (Extrait long - Classique)</option>
+                <option value="philosophie">Le Mythe de Sisyphe - Albert Camus (Réflexion)</option>
+                <option value="code_manifesto">Le Manifeste du Codeur Moderne (Technique)</option>
+                <option value="perso">Mon texte : L'enfer et le courage (Personnel)</option>
+            </select>
+        </nav>
+
+        <header class="stats-header">
+    <div class="stat-box">
+        <span class="label">Mots/min</span>
+        <span id="wpm" class="value">0</span>
+    </div>
+    <div class="stat-box">
+        <span class="label">Précision</span>
+        <span id="accuracy" class="value">100</span>%
+    </div>
+    <div class="stat-box">
+        <span class="label">Temps</span>
+        <span id="timer" class="value">0</span>s
+    </div>
+    <div class="stat-box">
+        <span class="label">Erreurs</span>
+        <span id="errors" class="value">0</span>
+    </div>
+</header>
+
+        <main id="typing-area">
+            <div id="text-display"></div>
+            
+            <input type="text" id="hidden-input" autocomplete="off" spellcheck="false">
+        </main>
+
+        <footer class="controls">
+            <p>Appuie sur <strong>Echap</strong> pour recommencer | Clique n'importe où pour réactiver le clavier</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
